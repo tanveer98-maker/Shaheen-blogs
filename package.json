@@ -1,0 +1,15 @@
+{
+  "name": "shaheenblogs",
+  "version": "1.0.0",
+  "description": "ShaheenBlogs - Modern CMS Blog powered by Eleventy + Decap CMS",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve",
+    "watch": "eleventy --watch"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^2.0.1",
+    "luxon": "^3.4.4",
+    "markdown-it": "^14.0.0"
+  }
+}
